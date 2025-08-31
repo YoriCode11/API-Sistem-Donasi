@@ -1,0 +1,1 @@
+a:3:{s:4:"time";i:1749545810;s:3:"ttl";i:300;s:4:"data";a:1:{i:0;a:3:{s:11:"id_kategori";s:1:"2";s:9:"id_barang";s:1:"2";s:6:"_links";a:2:{i:0;O:8:"stdClass":3:{s:4:"href";s:15:"barang_donasi/2";s:3:"rel";s:13:"barang_donasi";s:4:"type";s:3:"GET";}i:1;O:8:"stdClass":3:{s:4:"href";s:17:"kategori_barang/2";s:3:"rel";s:15:"kategori_barang";s:4:"type";s:3:"GET";}}}}}

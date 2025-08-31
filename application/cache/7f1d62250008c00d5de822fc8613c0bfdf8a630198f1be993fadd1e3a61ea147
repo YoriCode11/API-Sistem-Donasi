@@ -1,0 +1,1 @@
+a:3:{s:4:"time";i:1750328472;s:3:"ttl";i:300;s:4:"data";a:6:{s:10:"id_donatur";s:1:"9";s:4:"nama";s:3:"ham";s:6:"alamat";s:9:"jl kukury";s:5:"email";s:19:"ham123456@gmail.com";s:6:"kontak";s:10:"1212125588";s:6:"_links";a:1:{i:0;O:8:"stdClass":3:{s:4:"href";s:19:"barang?id_donatur=9";s:3:"rel";s:13:"barang_donasi";s:4:"type";s:3:"GET";}}}}
